@@ -1,0 +1,7 @@
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\bin\Debug\ConsoleApp3.exe.config
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\bin\Debug\ConsoleApp3.exe
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\bin\Debug\ConsoleApp3.pdb
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.AssemblyReference.cache
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.CoreCompileInputs.cache
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\obj\Debug\ConsoleApp3.exe
+E:\visual studio  (البنفسجي)\project . (C#)\project\ConsoleApp3\obj\Debug\ConsoleApp3.pdb
